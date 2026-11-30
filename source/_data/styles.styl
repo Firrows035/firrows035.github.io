@@ -1,0 +1,16 @@
+// ---------------------------------------------------------------
+// 自定义样式：source/_data/styles.styl
+// 由主题 _config.yml 的 custom_file_path.style 引入
+// ---------------------------------------------------------------
+
+// NexT 7.8 内置 Font Awesome 5 没有 bilibili 图标，
+// 这里用 /images/bilibili.svg 作为 mask 补齐，颜色跟随链接文字颜色。
+i.fa-bilibili::before
+  content: ''
+  display: inline-block
+  width: 1em
+  height: 1em
+  background-color: currentColor
+  -webkit-mask: url('/images/bilibili.svg') no-repeat center / contain
+  mask: url('/images/bilibili.svg') no-repeat center / contain
+  vertical-align: -0.125em
