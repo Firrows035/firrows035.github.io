@@ -122,6 +122,14 @@ search:
 
 # Extensions
 ## Plugins: https://hexo.io/plugins/
+mathjax:
+  tags: none
+  single_dollars: true    # ← 关键：允许单个 $ 作为行内公式定界符
+  cjk_width: 0.9
+  normal_width: 0.6
+  append_css: true
+  every_page: false
+
 ## Themes: https://hexo.io/themes/
 theme: next
 
