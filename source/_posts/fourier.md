@@ -32,14 +32,14 @@ $$
 | 时移 | $x(t-t_0)$ | $e^{-j\omega t_0}X(j\omega)$ |
 | 频移 | $e^{j\omega_0 t}x(t)$ | $X(j(\omega-\omega_0))$ |
 | 时间反转 | $x(-t)$ | $X(-j\omega)$ |
-| 尺度变换 | $x(at)$ | $\frac{1}{\left a \right}X\left(\frac{j\omega}{a}\right)$ |
+| 尺度变换 | $x(at)$ | $\frac{1}{\vert a \vert}X\vert(\frac{j\omega}{a}\vert)$ |
 | 卷积 | $x(t)*y(t)$ | $X(j\omega)Y(j\omega)$ |
 | 乘积 | $x(t)y(t)$ | $\frac{1}{2\pi}X(j\omega)*Y(j\omega)$ |
 | 时域微分 | $\frac{d}{dt}x(t)$ | $j\omega X(j\omega)$ |
 | 频域微分 | $tx(t)$ | $j\frac{d}{d\omega}X(j\omega)$ |
 | 积分 | $\int_{-\infty}^{t}x(\tau)\,d\tau$ | $\frac{1}{j\omega}X(j\omega)+\pi X(0)\delta(\omega)$ |
 | 共轭 | $x^*(t)$ | $X^*(-j\omega)$ |
-| 帕塞瓦尔定理 | $\int_{-\infty}^{\infty}\left x(t) \right^2 dt$ | $\frac{1}{2\pi}\int_{-\infty}^{\infty}\left X(j\omega) \right^2 d\omega$ |
+| 帕塞瓦尔定理 | $\int_{-\infty}^{\infty}\vert x(t) \vert^2 dt$ | $\frac{1}{2\pi}\int_{-\infty}^{\infty}\vert X(j\omega) \vert^2 d\omega$ |
 
 ---
 
@@ -74,11 +74,11 @@ $$
 ### 帕塞瓦尔定理
 
 $$
-\int_{-\infty}^{\infty}\left x(t) \right^2 dt = 
-\frac{1}{2\pi}\int_{-\infty}^{\infty}\left X(j\omega) \right^2 d\omega
+\int_{-\infty}^{\infty}\vert x(t) \vert^2 dt = 
+\frac{1}{2\pi}\int_{-\infty}^{\infty}\vert X(j\omega) \vert^2 d\omega
 $$
 
-时域总能量等于频域总能量（按 $1/(2\pi)$ 折算）。$\left X(j\omega) \right^2$ 常被称为能量谱密度。
+时域总能量等于频域总能量（按 $1/(2\pi)$ 折算）。$\vert X(j\omega) \vert^2$ 常被称为能量谱密度。
 
 ---
 
