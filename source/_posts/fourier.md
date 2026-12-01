@@ -1,6 +1,6 @@
 ---
 title: 傅里叶变换的主要性质
-date: 2025-12-01 10:00:00
+date: 2026-12-01 10:00:00
 tags: [信号处理, 傅里叶变换, 数学]
 categories: [笔记]
 mathjax: true
@@ -8,7 +8,7 @@ mathjax: true
 
 ## 约定与定义
 
-连续时间信号 \(x(t)\) 的傅里叶变换记为
+连续时间信号 $ \(x(t)\) $ 的傅里叶变换记为
 
 $$
 X(j\omega) = \int_{-\infty}^{\infty} x(t)\,e^{-j\omega t}\,dt
@@ -20,7 +20,7 @@ $$
 x(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty} X(j\omega)\,e^{j\omega t}\,d\omega
 $$
 
-以下用 \(x(t)\;\longleftrightarrow\;X(j\omega)\) 表示一对傅里叶变换。性质表中默认 \(a,b\) 为常数，\(t_0,\omega_0\) 为实数。
+以下用 $ \(x(t)\;\longleftrightarrow\;X(j\omega)\) $ 表示一对傅里叶变换。性质表中默认 \(a,b\) 为常数，\(t_0,\omega_0\) 为实数。
 
 ---
 
@@ -72,6 +72,8 @@ $$
 这是 LTI 系统频域分析的核心：输出频谱等于输入频谱乘以系统频率响应。反过来，时域乘积对应频域卷积（带 \(1/(2\pi)\) 因子），两者不要混淆。
 
 ### 帕塞瓦尔定理
+
+---
 
 $$
 \int_{-\infty}^{\infty}\lvert x(t) \rvert^2 dt
