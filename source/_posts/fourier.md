@@ -73,12 +73,8 @@ $$
 
 ### 帕塞瓦尔定理
 
----
-
 $$
-\int_{-\infty}^{\infty}\lvert x(t) \rvert^2 dt
-=
-\frac{1}{2\pi}\int_{-\infty}^{\infty}\lvert X(j\omega) \rvert^2 d\omega
+\int_{-\infty}^{\infty}\lvert x(t) \rvert^2 dt = \frac{1}{2\pi}\int_{-\infty}^{\infty}\lvert X(j\omega) \rvert^2 d\omega
 $$
 
 时域总能量等于频域总能量（按 \(1/(2\pi)\) 折算）。\(\lvert X(j\omega) \rvert^2\) 常被称为能量谱密度。
