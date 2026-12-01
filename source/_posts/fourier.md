@@ -22,6 +22,8 @@ $$
 
 以下用 $x(t)\;\longleftrightarrow\;X(j\omega)$ 表示一对傅里叶变换。性质表中默认 $a,b$ 为常数，$t_0,\omega_0$ 为实数。
 
+<!-- more -->
+
 ---
 
 ## 性质总表
