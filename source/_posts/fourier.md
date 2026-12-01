@@ -20,7 +20,7 @@ $$
 x(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty} X(j\omega)\,e^{j\omega t}\,d\omega
 $$
 
-以下用 $x(t)\;\longleftrightarrow\;X(j\omega)$ 表示一对傅里叶变换。性质表中默认 $a,b$ 为常数，$t_0,\omega_0$ 为实数。
+以下用 $x(t)\ \longleftrightarrow\ X(j\omega)$ 表示一对傅里叶变换。性质表中默认 $a,b$ 为常数，$t_0,\omega_0$ 为实数。
 
 <!-- more -->
 
@@ -52,13 +52,13 @@ $$
 时移不改变幅度谱，只附加一个线性相位：
 
 $$
-x(t-t_0)\;\longleftrightarrow\;e^{-j\omega t_0}X(j\omega)
+x(t-t_0)\ \longleftrightarrow\ e^{-j\omega t_0}X(j\omega)
 $$
 
 频移则是将整个频谱搬移 $\omega_0$，这在调制中非常基本：
 
 $$
-e^{j\omega_0 t}x(t)\;\longleftrightarrow\;X\bigl(j(\omega-\omega_0)\bigr)
+e^{j\omega_0 t}x(t)\ \longleftrightarrow\ X\bigl(j(\omega-\omega_0)\bigr)
 $$
 
 两者形式上的“对偶”提示了时域平移与频域调制之间的对称性。
@@ -68,7 +68,7 @@ $$
 时域卷积对应频域乘积：
 
 $$
-x(t)*y(t)\;\longleftrightarrow\;X(j\omega)Y(j\omega)
+x(t)*y(t)\ \longleftrightarrow\ X(j\omega)Y(j\omega)
 $$
 
 这是 LTI 系统频域分析的核心：输出频谱等于输入频谱乘以系统频率响应。反过来，时域乘积对应频域卷积（带 $1/(2\pi)$ 因子），两者不要混淆。
