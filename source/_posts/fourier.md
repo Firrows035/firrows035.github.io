@@ -2,7 +2,7 @@
 title: "傅里叶变换的主要性质"
 date: 2026-12-01 10:00:00
 tags: [信号处理, 傅里叶变换, 数学]
-categories: [`AI Generated`]
+categories: ["AI Generated"]
 mathjax: true
 ---
 
