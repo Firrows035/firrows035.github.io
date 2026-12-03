@@ -1,14 +1,14 @@
 ---
-title: "傅里叶变换的主要性质"
+title: "Fourier变换的主要性质"
 date: 2026-12-01 10:00:00
-tags: [信号处理, 傅里叶变换, 数学]
+tags: [信号处理, Fourier变换, 数学]
 categories: ["AI Generated"]
 mathjax: true
 ---
 
 ## 约定与定义
 
-连续时间信号 $x(t)$ 的傅里叶变换记为
+连续时间信号 $x(t)$ 的Fourier变换记为
 
 $$
 X(j\omega) = \int_{-\infty}^{\infty} x(t)\,e^{-j\omega t}\,dt
@@ -20,7 +20,7 @@ $$
 x(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty} X(j\omega)\,e^{j\omega t}\,d\omega
 $$
 
-以下用 $x(t)\ \longleftrightarrow\ X(j\omega)$ 表示一对傅里叶变换。性质表中默认 $a,b$ 为常数，$t_0,\omega_0$ 为实数。
+以下用 $x(t)\ \longleftrightarrow\ X(j\omega)$ 表示一对Fourier变换。性质表中默认 $a,b$ 为常数，$t_0,\omega_0$ 为实数。
 
 <!-- more -->
 
@@ -86,4 +86,4 @@ $$
 
 ## 小结
 
-傅里叶变换的性质可以浓缩为一句话：**时域的操作会以对偶的方式映射到频域，卷积与乘积互换角色，能量在变换下保持守恒（差一个 $2\pi$ 因子）**。把上面这张表当作速查表，再结合具体信号多做几组变换，性质就会变得非常自然。
+Fourier变换的性质可以浓缩为一句话：**时域的操作会以对偶的方式映射到频域，卷积与乘积互换角色，能量在变换下保持守恒（差一个 $2\pi$ 因子）**。把上面这张表当作速查表，再结合具体信号多做几组变换，性质就会变得非常自然。
