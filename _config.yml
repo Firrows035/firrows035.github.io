@@ -123,7 +123,7 @@ search:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 mathjax:
-  tags: all
+  tags: ams
   single_dollars: true    # ← 关键：允许单个 $ 作为行内公式定界符
   cjk_width: 0.9
   normal_width: 0.6
