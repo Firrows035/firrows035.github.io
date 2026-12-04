@@ -5,7 +5,6 @@ categories: [笔记]
 tags: [数学]
 mathjax: true
 ---
-# Laplace 变换知识点总结
 
 ## 1. 定义与存在条件
 
@@ -36,7 +35,7 @@ $$
 |f(t)|\le M e^{at},
 $$
 
-则 $f(t)$ 的 Laplace 变换在 $\operatorname{Re}(s)>a$ 时存在。
+则 $f(t)$ 的 Laplace 变换在 $\mathop{Re}(s)>a$ 时存在。
 
 > **注意：** 存在条件是充分条件，并非必要条件。实际计算时通常关注积分是否收敛以及变换的收敛域。
 
@@ -136,7 +135,7 @@ $$
 ### 2.6 积分性质
 
 $$
-\mathcal{L}\left\{\int_0^t f(\tau)\,\mathrm{d}\tau\right\}
+\mathcal{L}\{\int_0^t f(\tau)\,\mathrm{d}\tau\}
 =\frac{F(s)}{s}.
 $$
 
@@ -231,7 +230,7 @@ $$
 $$
 \mathcal{L}\{t^{\alpha-1}\}
 =\frac{\Gamma(\alpha)}{s^\alpha},
-\qquad \operatorname{Re}(s)>0,
+\qquad \mathop{Re}(s)>0,
 $$
 
 其中 $\Gamma(\alpha)$ 为 Gamma 函数。整数 $n\ge 0$ 时，
